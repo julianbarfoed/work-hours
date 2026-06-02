@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+credentials.json
+token.json
+employees.json
+work_hours.db
+reports/*.xlsx
+reports/*.csv
+.env

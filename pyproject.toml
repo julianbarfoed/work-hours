@@ -1,0 +1,23 @@
+[project]
+name = "work-hours-reporter"
+version = "0.1.0"
+description = "Local Google Calendar work-hours sync and salary report generator"
+requires-python = ">=3.11"
+dependencies = [
+  "google-api-python-client==2.151.0",
+  "google-auth-oauthlib==1.2.1",
+  "google-auth-httplib2==0.2.0",
+  "pydantic==2.10.3",
+  "python-dateutil==2.9.0.post0",
+  "typer==0.15.1",
+  "rich==13.9.4",
+  "pandas==2.2.3",
+  "openpyxl==3.1.5"
+]
+
+[project.scripts]
+work-hours = "work_hours_reporter.main:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

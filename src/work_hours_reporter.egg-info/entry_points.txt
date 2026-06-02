@@ -1,0 +1,2 @@
+[console_scripts]
+work-hours = work_hours_reporter.main:app

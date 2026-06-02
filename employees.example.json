@@ -1,0 +1,19 @@
+{
+  "timezone": "Europe/Copenhagen",
+  "weekday_rate": 150,
+  "night_weekend_rate": 170,
+  "night_start": "18:00",
+  "night_end": "06:00",
+  "employees": [
+    {
+      "name": "Anna",
+      "calendar_id": "anna_calendar_id@group.calendar.google.com",
+      "active": true
+    },
+    {
+      "name": "Peter",
+      "calendar_id": "peter_calendar_id@group.calendar.google.com",
+      "active": true
+    }
+  ]
+}
